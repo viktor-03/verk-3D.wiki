@@ -8,3 +8,4 @@
 
 3. og seinasta sem að ég gerði var að klára holurnar og gera gott lok fyrir boxið 
 
+![](https://github.com/viktor-03/verk-3D/blob/master/endir%203d%20verkefni.png)
