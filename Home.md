@@ -9,3 +9,5 @@
 3. og seinasta sem að ég gerði var að klára holurnar og gera gott lok fyrir boxið 
 
 ![](https://github.com/viktor-03/verk-3D/blob/master/endir%203d%20verkefni.png)
+
+4. tilgangurinn á þessu verkefni var að læra að nota tinkercad til að 3d printa og til að gera box fyrir arduino 
