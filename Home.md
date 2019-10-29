@@ -1,0 +1,1 @@
+![](https://github.com/viktor-03/verk-3D/blob/master/birjun%203d.png)
